@@ -1,0 +1,1 @@
+Solving this lab requires an understanding of several other web vulnerabilities. If you're still having trouble solving it after several hours, we recommend completing all other topics on the [Web Security Academy](https://portswigger.net/web-security) first.
